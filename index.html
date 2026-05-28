@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#065f46" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="description" content="Pengumuman Kelulusan SDN 183/II Sumber Mulya - Sekolah Pemimpin Masa Depan" />
+  <title>Pengumuman Kelulusan | SDN 183/II Sumber Mulya</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <style>
+    :root {
+      --green-950:#022c22; --green-900:#064e3b; --green-800:#065f46; --green-700:#047857;
+      --green-600:#059669; --green-100:#d1fae5; --green-50:#ecfdf5; --yellow:#facc15;
+      --slate-950:#020617; --slate-800:#1e293b; --slate-700:#334155; --slate-600:#475569;
+      --slate-500:#64748b; --slate-400:#94a3b8; --slate-200:#e2e8f0; --slate-100:#f1f5f9;
+      --red-700:#b91c1c; --red-50:#fef2f2; --red-100:#fee2e2;
+    }
+    * { box-sizing:border-box; }
+    html, body { margin:0; min-height:100%; font-family:Inter, Arial, Helvetica, sans-serif; }
+    body {
+      color:var(--slate-800); min-height:100vh; background:
+        radial-gradient(circle at 15% 22%, rgba(250,204,21,.16), transparent 25%),
+        radial-gradient(circle at 87% 76%, rgba(45,212,191,.14), transparent 25%),
+        linear-gradient(135deg,var(--green-950),var(--green-900) 48%,#0f766e);
+    }
+    body::before, body::after { content:""; position:fixed; border-radius:999px; filter:blur(4px); opacity:.35; z-index:0; animation:float 12s ease-in-out infinite alternate; }
+    body::before { width:270px; height:270px; left:-95px; top:80px; background:#facc15; }
+    body::after { width:310px; height:310px; right:-115px; bottom:25px; background:#2dd4bf; animation-delay:-4s; }
+    @keyframes float { to { transform:translateY(-18px) scale(1.06); } }
+    .page { position:relative; z-index:1; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:28px 16px; }
+    .brand { text-align:center; color:#fff; margin-bottom:25px; }
+    .logo-wrap { width:124px;height:124px;border-radius:50%;display:grid;place-items:center;margin:0 auto 17px;background:rgba(255,255,255,.98);padding:9px;box-shadow:0 20px 45px rgba(0,0,0,.24);border:4px solid rgba(250,204,21,.45); }
+    .logo-wrap img { width:100%;height:100%;object-fit:contain; }
+    .overline { margin:0; font-weight:800; color:#fde047; font-size:12px; letter-spacing:.34em; text-transform:uppercase; }
+    h1 { margin:9px 0 12px; font-size:clamp(24px,5vw,34px); line-height:1.18; font-weight:900; text-transform:uppercase; }
+    .motto { display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(255,255,255,.19); background:rgba(255,255,255,.09); padding:10px 17px; border-radius:999px; color:#fef3c7; font-size:14px; font-weight:600; }
+    .icon { width:19px;height:19px;vertical-align:middle;flex:none; }
+    .card { width:100%; max-width:438px; border-radius:30px; background:#fff; padding:30px 26px; box-shadow:0 25px 60px rgba(0,0,0,.26); }
+    .card h2 { text-align:center; margin:0 0 8px; font-size:22px; font-weight:850; color:var(--slate-950); }
+    .hint { text-align:center; margin:0 0 25px; color:var(--slate-500); font-size:14px; line-height:1.6; }
+    label { display:block; color:var(--slate-700); font-size:14px; font-weight:700; margin-bottom:8px; }
+    .field { margin-bottom:17px; }
+    .input-wrap { display:flex;align-items:center;border:1px solid var(--slate-200);background:#f8fafc;border-radius:14px;overflow:hidden;transition:.18s; }
+    .input-wrap:focus-within { border-color:var(--green-600); box-shadow:0 0 0 3px rgba(5,150,105,.14); background:#fff; }
+    .input-icon { margin-left:14px;color:var(--slate-400); }
+    input { border:0;background:transparent;outline:none;width:100%;padding:15px 13px;color:var(--slate-800);font-size:14px;font-weight:600; }
+    #nama { text-transform:uppercase; }
+    #nisn { letter-spacing:.17em; }
+    input::placeholder { font-weight:400; color:var(--slate-400); letter-spacing:normal; text-transform:none; }
+    .toggle { border:0;background:transparent;padding:14px;color:var(--slate-500);cursor:pointer; }
+    .toggle:hover { color:var(--green-700); }
+    .alert { display:none; padding:12px 13px; margin:3px 0 16px; border:1px solid var(--red-100); background:var(--red-50); color:var(--red-700); font-size:13px; line-height:1.5; border-radius:12px; }
+    .alert.show { display:block; }
+    .btn { width:100%;border:0;border-radius:14px;background:var(--green-700);color:#fff;font-size:14px;font-weight:800;padding:16px;cursor:pointer;transition:.18s;display:inline-flex;justify-content:center;align-items:center;gap:9px; }
+    .btn:hover { background:var(--green-800);transform:translateY(-1px); }
+    .btn:disabled { opacity:.7;cursor:wait;transform:none; }
+    .privacy { color:var(--slate-400);text-align:center;font-size:12px;line-height:1.55;margin:22px 0 0; }
+    footer { color:rgba(255,255,255,.64);font-size:12px;text-align:center;margin-top:27px; }
+    .hidden { display:none !important; }
+    .result { width:100%;max-width:760px;background:#fff;border-radius:31px;overflow:hidden;box-shadow:0 25px 62px rgba(0,0,0,.27); }
+    .result-head { background:linear-gradient(135deg,var(--green-950),var(--green-800),#0f766e); color:#fff; text-align:center; padding:27px 22px 31px; }
+    .result-head .logo-wrap { width:102px;height:102px;margin-bottom:14px; }
+    .result-head h1 { font-size:clamp(22px,4vw,28px);margin:8px 0 9px; }
+    .result-body { position:relative;text-align:center;padding:36px 25px 31px; }
+    .watermark { position:absolute;right:24px;top:26px;color:rgba(5,150,105,.055);width:145px;height:145px; }
+    .small-title { text-transform:uppercase;color:var(--slate-400);font-size:11px;font-weight:800;letter-spacing:.28em;margin:0; }
+    .declare { margin:22px 0 0;color:var(--slate-600);font-size:14px;font-weight:650; }
+    #studentName { font-weight:950;text-transform:uppercase;line-height:1.25;font-size:clamp(26px,5vw,34px);margin:12px auto 22px;color:var(--slate-950);max-width:620px; }
+    .metadata { margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);max-width:432px;text-align:left;background:#f8fafc;border:1px solid var(--slate-100);border-radius:17px;padding:17px;gap:14px; }
+    .meta-label { font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--slate-400);font-weight:750;margin-bottom:5px; }
+    .meta-value { font-size:16px;font-weight:800;color:var(--slate-700); }
+    .status-box { border:2px solid #a7f3d0;background:var(--green-50);max-width:535px;margin:28px auto 0;border-radius:19px;padding:21px 18px; }
+    .check { color:var(--green-600);width:51px;height:51px; }
+    .status-label { color:var(--green-700);font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:850;margin:10px 0 4px; }
+    #studentStatus { margin:0;color:var(--green-700);font-weight:950;letter-spacing:.07em;font-size:50px; }
+    .message { max-width:550px;margin:25px auto 0;color:var(--slate-600);font-size:14px;line-height:1.8; }
+    .actions { display:flex;justify-content:center;gap:12px;margin-top:30px;padding-top:23px;border-top:1px solid var(--slate-100); }
+    .action { width:auto;min-width:145px;padding:14px 21px; }
+    .outline { color:var(--slate-600);background:#fff;border:1px solid var(--slate-200); }
+    .outline:hover { background:#f8fafc;color:var(--slate-800); }
+    .confetti { position:fixed; top:-18px; width:10px; height:15px; opacity:.9; z-index:12; animation:fall 2.6s linear forwards; }
+    @keyframes fall { to { transform:translateY(108vh) rotate(720deg); opacity:.25; } }
+    @media (max-width:480px) { .card { padding:26px 19px; } .result-body { padding:30px 17px 24px; } .actions{flex-direction:column-reverse;} .action{width:100%;} .watermark{display:none;} }
+    @media print {
+      @page { size:A4; margin:13mm; }
+      body { background:#fff !important; }
+      body::before, body::after, footer, #loginView, .actions { display:none !important; }
+      .page { min-height:unset; padding:0; display:block; }
+      .result { max-width:none; border-radius:0; box-shadow:none; display:block !important; border:1px solid #e2e8f0; }
+      .result-body { padding-bottom:42px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section id="loginView" aria-label="Login pengumuman kelulusan">
+      <header class="brand">
+        <div class="logo-wrap"><img src="assets/logo.png" alt="Logo SDN 183/II Sumber Mulya" /></div>
+        <p class="overline">Pengumuman Kelulusan</p>
+        <h1>SDN 183/II Sumber Mulya</h1>
+        <p class="motto">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10v10h16V10"/><path d="m2 10 10-7 10 7"/><path d="M9 20v-6h6v6"/></svg>
+          Sekolah Pemimpin Masa Depan
+        </p>
+      </header>
+
+      <div class="card">
+        <h2>Masuk untuk Melihat Hasil</h2>
+        <p class="hint">Masukkan nama lengkap sesuai data sekolah dan gunakan NISN sebagai password.</p>
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="nama">Nama Siswa</label>
+            <div class="input-wrap">
+              <svg class="icon input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+              <input id="nama" name="nama" required autocomplete="off" placeholder="Masukkan nama lengkap" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="nisn">Password / NISN</label>
+            <div class="input-wrap">
+              <svg class="icon input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <input id="nisn" name="nisn" required autocomplete="new-password" inputmode="numeric" type="password" maxlength="10" placeholder="Masukkan NISN" />
+              <button id="showPassword" type="button" class="toggle" aria-label="Tampilkan NISN">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.06 12.35a1 1 0 0 1 0-.7C3.45 7.48 7.27 5 12 5s8.55 2.48 9.94 6.65a1 1 0 0 1 0 .7C20.55 16.52 16.73 19 12 19s-8.55-2.48-9.94-6.65Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <div id="loginAlert" class="alert" role="alert" aria-live="polite"></div>
+          <button id="submitButton" class="btn" type="submit">Lihat Pengumuman</button>
+        </form>
+        <p class="privacy">Data NISN tidak ditampilkan pada halaman publik. Jangan membagikan NISN Anda kepada pihak lain.</p>
+      </div>
+      <footer>© 2026 SDN 183/II Sumber Mulya · Tahun Pelajaran 2025/2026</footer>
+    </section>
+
+    <section id="resultView" class="result hidden" aria-label="Hasil kelulusan" aria-live="polite">
+      <header class="result-head">
+        <div class="logo-wrap"><img src="assets/logo.png" alt="Logo SDN 183/II Sumber Mulya" /></div>
+        <p class="overline">Pengumuman Kelulusan</p>
+        <h1>SDN 183/II Sumber Mulya</h1>
+        <p class="motto">Sekolah Pemimpin Masa Depan</p>
+      </header>
+      <div class="result-body">
+        <svg class="watermark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l4 2.18V17l7 4 7-4v-5.82L21 10.09V17h2V9L12 3Zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9ZM17 15.82l-5 2.86-5-2.86v-3.55l5 2.73 5-2.73v3.55Z"/></svg>
+        <p class="small-title">Berdasarkan Hasil Kelulusan</p>
+        <p class="declare">Dinyatakan bahwa peserta didik:</p>
+        <h2 id="studentName"></h2>
+        <div class="metadata">
+          <div><div class="meta-label">No. Induk</div><div id="studentNoInduk" class="meta-value"></div></div>
+          <div><div class="meta-label">NISN</div><div id="studentNisn" class="meta-value"></div></div>
+        </div>
+        <div class="status-box">
+          <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+          <p class="status-label">Status Kelulusan</p>
+          <p id="studentStatus"></p>
+        </div>
+        <p class="message">Selamat atas kelulusan yang telah diraih. Teruslah belajar, berkarya, dan menjadi pemimpin masa depan yang berkarakter.</p>
+        <div class="actions">
+          <button type="button" id="logoutButton" class="btn action outline">Keluar</button>
+          <button type="button" id="printButton" class="btn action">Cetak Hasil</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    'use strict';
+    const CONFIG = { salt: 'SDN183-KELULUSAN-2026-v1', maxAttempts: 3, lockSeconds: 30 };
+    const SECURE_RECORDS = {"f5d18d9f59568d78f7d40988b00a4c3b35b7c4f58a02740555d2a1f5d83b4192":{"iv":"3GC4tLHb05VrPjOS","data":"Ce4hG4xozaq4gRHh/W88+cAT+ut4GgSEBJikj2UlPyIxvofTsUWp7uR8xwcy1+hAOykNqzlGEWB3XUpX6Goso6jgnmaNruBxMUiS4aARKr/dn+JtE4Kh8yLe6HI="},"1e0f2918a486a23d7e4e167c4586d856d62281ea2719e98ef90daac98a47c838":{"iv":"Kr88reVKvqsMIbsD","data":"cmJba5Z7/sSKX/hJVJDaSyEIX/BFUW853vSJkXHy1uUIj2eRxOgRnXvUJzqCuAR/XehC3fg9zP9XEXj2pmK7yIKqsAS3GWyQ7iRutD53niOhTcwAR1PysdWSDCDN/zyaaw=="},"2ce1e048353c9bad8c3ad3c224d7fe62b6a2c10083c813d4e990109c68eb066d":{"iv":"0zIcqDjWwfex/d2w","data":"/BQdhKZEc3rrKYwOJVbM7bxZqp7Rjsr4d47R+U3GUsgD8vghInxltQdmQKBKdubvlhAC4H0ahAH1eS/UMNdxMzGysysmgtcjxZJFqMyI4s8PSi1z9xI="},"24eb68c53a7ad5259dae65b8635e2bcec6a6034ae8c8fdb20cf9c26df6e1709b":{"iv":"ypbxgqV484TEx2mO","data":"CtGbtOFWSzZ2J6p7V25Z57dXeHRrqyjTxSE2ait8SJxiwiFis+fmDjR+8OTnU6cEeu4CB1n+ziH1051VXuvxIhv/dE9jiO95eV0KIsUMWEosW6HA6OZZq9wEn4nM5bWU"},"f8a810ad8f3a16302747f6f5ab01151674d0628bebfd15c3b796302a66894b8c":{"iv":"nfuoBpV7yEtxRF/E","data":"OWyycS8cuEKN9CuCQsTPQ53ibLFLacwoErcLcf/cIYkZY1QQMX01gKssQFoVzHEG0q85hMxpKGk6PONpWwDIs7qa3MMo45WETZakxOGW+nsCNgxjLIu5gxABOxl6H/3ALDNgQA=="},"718ca56c8f85db061f55f90f0e3337126e64031ede166677bc555d956e681f0f":{"iv":"65qHON7Vj8BVJGEX","data":"sWjsLcWYW1mGmQeYM5ZDDcvFYO2XhwCuDKLplxZdGkAdAWdGnut46OqgPvb8kR/9QOITZUV6WFv6wf1IRBJk7bsscHyeuRRcmPvBjpYoUmOczObFEDCVuUs1xKpW7AjY0A=="},"90a8c22ae549a4de6db01d733eaf1175d09ff32611521b8dd421f3e14548dffa":{"iv":"cyGWCPWEFmk2xZXT","data":"51Jk6TcL9To9kwOiV28v7zb0OB55HzXcQUWGX4BzLhykhPXjmt2C0V4YQOYJSk9qcMoLoFDaQhoTFKTVEH9q1bzJsTkqZKAeSI8TwMWC5H9WD2RIYtZ4LClTkMfZY4veIA=="},"71d5668e42e9da082ed90439cb08dd34a9bee1855121491970b2e01db1ea840a":{"iv":"c7LPky8L3aDQ/r+h","data":"GNx+sydwBdd8e6X+DzSZnnb+3d2Yyau7iWQv473IEPXjy8hYyN4A63OMotANY7FAbFzxZClohr6AACe9yHSbeA7M1zryC3UV9ayzstZjs2cpXElODw+dvBcL2oIa/Yow6aY="},"02ea49ec0dd83d9ac5ad059baf5e9eb81c9f64af364ee9a55dc0d92d7794cdce":{"iv":"O9/j/sjd+uT+vH5N","data":"3w7rWzQoItKSSjlmNLNMJ9/whQIs71a1UNSaxRX2bKD/XtIZ0dD1Yzp8JvZjpl6kBpNM/ATxzuKVf2zcPG8BvMZdXM/z75gHbGkbviej3SgKxs/JZ/wGkdA="}};
+    const $ = (id) => document.getElementById(id);
+    let failedAttempts = 0;
+    let lockedUntil = 0;
+
+    function normalizeName(value) { return value.trim().toUpperCase().replace(/\s+/g, ' '); }
+    function bytesToHex(bytes) { return Array.from(bytes).map(b => b.toString(16).padStart(2, '0')).join(''); }
+    function fromBase64(value) { return Uint8Array.from(atob(value), c => c.charCodeAt(0)); }
+    function maskNisn(nisn) { return `${nisn.slice(0,4)}••••${nisn.slice(-2)}`; }
+    async function digest(value) { return new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value))); }
+
+    async function authenticate(name, nisn) {
+      const keyText = `${CONFIG.salt}|${normalizeName(name)}|${nisn.trim()}`;
+      const loginId = bytesToHex(await digest(`LOGIN|${keyText}`));
+      const record = SECURE_RECORDS[loginId];
+      if (!record) return null;
+      try {
+        const keyBytes = await digest(keyText);
+        const key = await crypto.subtle.importKey('raw', keyBytes, 'AES-GCM', false, ['decrypt']);
+        const clear = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromBase64(record.iv) }, key, fromBase64(record.data));
+        return JSON.parse(new TextDecoder().decode(clear));
+      } catch (_) { return null; }
+    }
+
+    function alertLogin(message) { $('loginAlert').textContent = message; $('loginAlert').classList.add('show'); }
+    function clearAlert() { $('loginAlert').classList.remove('show'); $('loginAlert').textContent = ''; }
+    function lockRemaining() { return Math.max(0, Math.ceil((lockedUntil - Date.now()) / 1000)); }
+
+    function showResult(student) {
+      $('studentName').textContent = student.name;
+      $('studentNoInduk').textContent = student.noInduk;
+      $('studentNisn').textContent = maskNisn(student.nisn);
+      $('studentStatus').textContent = student.status;
+      $('loginView').classList.add('hidden');
+      $('resultView').classList.remove('hidden');
+      document.title = 'Hasil Kelulusan | SDN 183/II Sumber Mulya';
+      celebration();
+    }
+    function logout() {
+      $('nama').value = ''; $('nisn').value = ''; clearAlert();
+      $('resultView').classList.add('hidden'); $('loginView').classList.remove('hidden');
+      document.title = 'Pengumuman Kelulusan | SDN 183/II Sumber Mulya';
+      $('nama').focus();
+    }
+    function celebration() {
+      const colors = ['#facc15','#10b981','#14b8a6','#f59e0b','#22c55e'];
+      for (let i=0; i<38; i++) {
+        const el = document.createElement('span');
+        el.className = 'confetti';
+        el.style.left = `${Math.random()*100}vw`;
+        el.style.background = colors[i % colors.length];
+        el.style.transform = `rotate(${Math.random()*360}deg)`;
+        el.style.animationDelay = `${Math.random()*.5}s`;
+        document.body.appendChild(el);
+        window.setTimeout(() => el.remove(), 3300);
+      }
+    }
+
+    $('nisn').addEventListener('input', (e) => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 10); });
+    $('showPassword').addEventListener('click', () => {
+      const shown = $('nisn').type === 'text';
+      $('nisn').type = shown ? 'password' : 'text';
+      $('showPassword').setAttribute('aria-label', shown ? 'Tampilkan NISN' : 'Sembunyikan NISN');
+    });
+    $('loginForm').addEventListener('submit', async (event) => {
+      event.preventDefault(); clearAlert();
+      const remaining = lockRemaining();
+      if (remaining) { alertLogin(`Terlalu banyak percobaan. Silakan coba kembali dalam ${remaining} detik.`); return; }
+      const name = $('nama').value; const nisn = $('nisn').value;
+      if (!normalizeName(name) || nisn.length !== 10) { alertLogin('Masukkan nama lengkap dan NISN 10 digit dengan benar.'); return; }
+      $('submitButton').disabled = true; $('submitButton').textContent = 'Memeriksa Data...';
+      const student = await authenticate(name, nisn);
+      $('submitButton').disabled = false; $('submitButton').textContent = 'Lihat Pengumuman';
+      if (!student) {
+        failedAttempts += 1;
+        if (failedAttempts >= CONFIG.maxAttempts) {
+          lockedUntil = Date.now() + CONFIG.lockSeconds * 1000; failedAttempts = 0;
+          alertLogin('Data tidak sesuai. Akses dikunci sementara selama 30 detik.');
+        } else { alertLogin('Nama siswa atau NISN tidak sesuai. Silakan periksa kembali data Anda.'); }
+        return;
+      }
+      failedAttempts = 0; showResult(student);
+    });
+    $('logoutButton').addEventListener('click', logout);
+    $('printButton').addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>
